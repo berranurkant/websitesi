@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yabancı Dizi Tanıtım Sitesi</title>
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js"></script>
+</head>
+<body>
+    <!-- Header / Navigasyon -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-tv"></i>
+                <span>Dizi Dünyası</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Ana Sayfa</a></li>
+                <li><a href="#stranger-things">Stranger Things</a></li>
+                <li><a href="#reacher">Reacher</a></li>
+                <li><a href="#dexter">Dexter</a></li>
+                <li><a href="#breaking-bad">Breaking Bad</a></li>
+                <li><a href="#the-witcher">The Witcher</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Ana İçerik -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="page active">
+            <div class="hero">
+                <h1>En İyi Yabancı Diziler</h1>
+                <p>En popüler yabancı dizilerin detaylı açıklamaları, oyuncu kadroları ve bilgileri burada!</p>
+                <div class="dizi-grid">
+                    <div class="dizi-card" data-target="#stranger-things">
+                        <img src="https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg" alt="Stranger Things">
+                        <div class="card-content">
+                            <h3>Stranger Things</h3>
+                            <p>Bilim Kurgu / Korku</p>
+                        </div>
+                    </div>
+                    <div class="dizi-card" data-target="#reacher">
+                        <img src="https://images.justwatch.com/poster/326970737/s166/jack-reacher.avif" alt="Reacher">
+                        <div class="card-content">
+                            <h3>Reacher</h3>
+                            <p>Aksiyon / Gerilim</p>
+                        </div>
+                    </div>
+                    <div class="dizi-card" data-target="#dexter">
+                        <img src="https://mediacms01.digiturkplay.com/sa_bc/PZ0000006427/dexter-season1_220x286.jpg" alt="Dexter">
+                        <div class="card-content">
+                            <h3>Dexter</h3>
+                            <p>Suç / Dram</p>
+                        </div>
+                    </div>
+                </div>
+                <p class="instructions">Bir dizi seçerek detaylı bilgilere ulaşabilirsiniz.</p>
+            </div>
+        </section>
+
+        <!-- Stranger Things Sayfası -->
+        <section id="stranger-things" class="page">
+            <div class="container">
+                <h2 class="page-title">Stranger Things</h2>
+                <div class="dizi-header">
+                    <div class="dizi-poster">
+                        <img src="https://static.tvmaze.com/uploads/images/original_untouched/595/1489169.jpg" alt="Stranger Things">
+                    </div>
+                    <div class="dizi-info">
+                        <div class="info-item"><strong>Tür:</strong> Bilim Kurgu, Korku, Dram</div>
+                        <div class="info-item"><strong>Sezon Sayısı:</strong> 5</div>
+                        <div class="info-item"><strong>Bölüm Sayısı:</strong> 42</div>
+                        <div class="info-item"><strong>Yayın Tarihi:</strong> 2016-günümüz</div>
+                        <div class="info-item"><strong>IMDB Puanı:</strong> 8.7/10</div>
+                    </div>
+                </div>
+                
+                <div class="dizi-aciklama">
+                    <h3>Dizi Hakkında</h3>
+                    <p>Stranger Things, 1980'lerin Indiana kasabası Hawkins'te geçen, doğaüstü olayları ve gizemli güçleri konu alan bir bilim kurgu-korku dizisidir. Dizi, kaybolan bir çocuğun ardından yaşananları, onu arayan arkadaşlarını, ailesini ve kasabada ortaya çıkan doğaüstü olayları anlatır.</p>
+                    <p>Hawkins Ulusal Laboratuvarı'nda yapılan gizli deneyler sırasında "Ters Dünya" adı verilen paralel bir boyuta açılan bir portal açılır. Bu portal, kasabaya garip ve tehlikeli varlıkların girmesine neden olur. Çocuklar, gençler ve yetişkinler, bu tehditle mücadele etmek için bir araya gelir.</p>
+                </div>
+                
+                <div class="oyuncu-kadrosu">
+                    <h3>Oyuncu Kadrosu</h3>
+                    <div class="oyuncu-grid">
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">MW</div>
+                            <h4>Millie Bobby Brown</h4>
+                            <p>On Bir / Jane Hopper</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">FG</div>
+                            <h4>Finn Wolfhard</h4>
+                            <p>Mike Wheeler</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">GS</div>
+                            <h4>Gaten Matarazzo</h4>
+                            <p>Dustin Henderson</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">CD</div>
+                            <h4>Caleb McLaughlin</h4>
+                            <p>Lucas Sinclair</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">WH</div>
+                            <h4>Winona Ryder</h4>
+                            <p>Joyce Byers</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">DH</div>
+                            <h4>David Harbour</h4>
+                            <p>Jim Hopper</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reacher Sayfası -->
+        <section id="reacher" class="page">
+            <div class="container">
+                <h2 class="page-title">Reacher</h2>
+                <div class="dizi-header">
+                    <div class="dizi-poster">
+                        <img src="https://images.justwatch.com/poster/326970737/s166/jack-reacher.avif" alt="Reacher">
+                    </div>
+                    <div class="dizi-info">
+                        <div class="info-item"><strong>Tür:</strong> Aksiyon, Gerilim, Suç</div>
+                        <div class="info-item"><strong>Sezon Sayısı:</strong> 2</div>
+                        <div class="info-item"><strong>Bölüm Sayısı:</strong> 16</div>
+                        <div class="info-item"><strong>Yayın Tarihi:</strong> 2022-günümüz</div>
+                        <div class="info-item"><strong>IMDB Puanı:</strong> 8.1/10</div>
+                    </div>
+                </div>
+                
+                <div class="dizi-aciklama">
+                    <h3>Dizi Hakkında</h3>
+                    <p>Reacher, Lee Child'ın aynı adlı roman serisinden uyarlanan bir aksiyon-gerilim dizisidir. Dizi, eski bir askeri polis olan Jack Reacher'ın maceralarını konu alır. Reacher, ordudan ayrıldıktan sonra Amerika'yı gezerek yanlış giden durumları düzeltmeye çalışan, güçlü ve zeki bir karakterdir.</p>
+                    <p>İlk sezonda Reacher, Georgia'daki hayali bir kasaba olan Margrave'de bir cinayetle suçlanır. Suçsuz olduğunu kanıtlamak için kasabanın karanlık sırlarını ortaya çıkarmaya çalışır. İkinci sezonda ise eski askeri birliğinden arkadaşlarının teker teker öldürülmesi üzerine harekete geçer.</p>
+                </div>
+                
+                <div class="oyuncu-kadrosu">
+                    <h3>Oyuncu Kadrosu</h3>
+                    <div class="oyuncu-grid">
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">AR</div>
+                            <h4>Alan Ritchson</h4>
+                            <p>Jack Reacher</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">WF</div>
+                            <h4>Willa Fitzgerald</h4>
+                            <p>Roscoe Conklin</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">MC</div>
+                            <h4>Malcolm Goodwin</h4>
+                            <p>Oscar Finlay</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">KS</div>
+                            <h4>Kristin Kreuk</h4>
+                            <p>Charlie Hubble</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">BM</div>
+                            <h4>Bruce McGill</h4>
+                            <p>Teğmen Baker</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">CW</div>
+                            <h4>Chris Webster</h4>
+                            <p>KJ Kliner Jr.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dexter Sayfası -->
+        <section id="dexter" class="page">
+            <div class="container">
+                <h2 class="page-title">Dexter</h2>
+                <div class="dizi-header">
+                    <div class="dizi-poster">
+                        <img src="https://mediacms01.digiturkplay.com/sa_bc/PZ0000006427/dexter-season1_220x286.jpg" alt="Dexter">
+                    </div>
+                    <div class="dizi-info">
+                        <div class="info-item"><strong>Tür:</strong> Suç, Dram, Gerilim</div>
+                        <div class="info-item"><strong>Sezon Sayısı:</strong> 9 (8+1 yeni sezon)</div>
+                        <div class="info-item"><strong>Bölüm Sayısı:</strong> 96</div>
+                        <div class="info-item"><strong>Yayın Tarihi:</strong> 2006-2022</div>
+                        <div class="info-item"><strong>IMDB Puanı:</strong> 8.6/10</div>
+                    </div>
+                </div>
+                
+                <div class="dizi-aciklama">
+                    <h3>Dizi Hakkında</h3>
+                    <p>Dexter, Jeff Lindsay'in "Darkly Dreaming Dexter" romanından uyarlanan bir suç-dram dizisidir. Dizi, Miami Metro Polis Departmanı'nda kan spatter uzmanı olarak çalışan, aynı zamanda seri katil olan Dexter Morgan'ın hikayesini anlatır.</p>
+                    <p>Dexter, çocukken annesinin bir oduncu deposunda öldürülmesine tanık olduktan sonra travma geçirir. Üvey babası Harry Morgan, Dexter'ın içindeki öldürme dürtüsünü yönlendirmek için ona bir "kod" öğretir: sadece kanıtlanmış suçluları, onları asla yakalanmayacak şekilde öldürebilir. Dexter bu sayede hem polis departmanında çalışır hem de Miami'deki suçluları ortadan kaldırır.</p>
+                </div>
+                
+                <div class="oyuncu-kadrosu">
+                    <h3>Oyuncu Kadrosu</h3>
+                    <div class="oyuncu-grid">
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">MH</div>
+                            <h4>Michael C. Hall</h4>
+                            <p>Dexter Morgan</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">JC</div>
+                            <h4>Jennifer Carpenter</h4>
+                            <p>Debra Morgan</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">DC</div>
+                            <h4>David Zayas</h4>
+                            <p>Angel Batista</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">JH</div>
+                            <h4>James Remar</h4>
+                            <p>Harry Morgan</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">CL</div>
+                            <h4>C.S. Lee</h4>
+                            <p>Vince Masuka</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">LL</div>
+                            <h4>Lauren Vélez</h4>
+                            <p>Maria LaGuerta</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breaking Bad Sayfası -->
+        <section id="breaking-bad" class="page">
+            <div class="container">
+                <h2 class="page-title">Breaking Bad</h2>
+                <div class="dizi-header">
+                    <div class="dizi-poster">
+                        <img src="https://images.justwatch.com/poster/110511366/s166/breaking-bad.avif" alt="Breaking Bad">
+                    </div>
+                    <div class="dizi-info">
+                        <div class="info-item"><strong>Tür:</strong> Suç, Dram, Gerilim</div>
+                        <div class="info-item"><strong>Sezon Sayısı:</strong> 5</div>
+                        <div class="info-item"><strong>Bölüm Sayısı:</strong> 62</div>
+                        <div class="info-item"><strong>Yayın Tarihi:</strong> 2008-2013</div>
+                        <div class="info-item"><strong>IMDB Puanı:</strong> 9.5/10</div>
+                    </div>
+                </div>
+                
+                <div class="dizi-aciklama">
+                    <h3>Dizi Hakkında</h3>
+                    <p>Breaking Bad, New Mexico'da geçen, lise kimya öğretmeni Walter White'ın ölümcül akciğer kanseri teşhisi konduktan sonra ailesinin geleceğini güvence altına almak için metamfetamin üretmeye ve satmaya başlamasını konu alan bir suç-dram dizisidir.</p>
+                    <p>Walter, eski öğrencisi Jesse Pinkman ile birlikte yüksek kaliteli metamfetamin üretir ve satar. Zaman geçtikçe Walter, suç dünyasında daha derine iner ve "Heisenberg" takma adıyla tanınan acımasız bir uyuşturucu baronuna dönüşür. Dizi, iyi bir adamın kötüye dönüşümünü ve eylemlerinin hem kendisi hem de çevresindekiler üzerindeki yıkıcı etkilerini gösterir.</p>
+                </div>
+                
+                <div class="oyuncu-kadrosu">
+                    <h3>Oyuncu Kadrosu</h3>
+                    <div class="oyuncu-grid">
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">BC</div>
+                            <h4>Bryan Cranston</h4>
+                            <p>Walter White</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">AP</div>
+                            <h4>Aaron Paul</h4>
+                            <p>Jesse Pinkman</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">RG</div>
+                            <h4>Anna Gunn</h4>
+                            <p>Skyler White</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">DN</div>
+                            <h4>Dean Norris</h4>
+                            <p>Hank Schrader</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">BJ</div>
+                            <h4>Betsy Brandt</h4>
+                            <p>Marie Schrader</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">RJ</div>
+                            <h4>RJ Mitte</h4>
+                            <p>Walter White Jr.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The Witcher Sayfası -->
+        <section id="the-witcher" class="page">
+            <div class="container">
+                <h2 class="page-title">The Witcher</h2>
+                <div class="dizi-header">
+                    <div class="dizi-poster">
+                        <img src="https://filmmakinesi.to/uploads/postlar/afis/the-witcher-2019-772.jpg-thumb-detay.webp" alt="The Witcher">
+                    </div>
+                    <div class="dizi-info">
+                        <div class="info-item"><strong>Tür:</strong> Fantezi, Dram, Aksiyon</div>
+                        <div class="info-item"><strong>Sezon Sayısı:</strong> 3</div>
+                        <div class="info-item"><strong>Bölüm Sayısı:</strong> 24</div>
+                        <div class="info-item"><strong>Yayın Tarihi:</strong> 2019-günümüz</div>
+                        <div class="info-item"><strong>IMDB Puanı:</strong> 8.2/10</div>
+                    </div>
+                </div>
+                
+                <div class="dizi-aciklama">
+                    <h3>Dizi Hakkında</h3>
+                    <p>The Witcher, Andrzej Sapkowski'nin aynı adlı kitap serisinden uyarlanan bir fantezi dizisidir. Dizi, mutant bir canavar avcısı olan Geralt of Rivia'nın, insanların çoğunlukla kötü niyetli yaratıklardan daha tehlikeli olduğu, karmaşık bir dünyada kaderine doğru yolculuğunu anlatır.</p>
+                    <p>Geralt, "Witcher" olarak bilinen, özel eğitimlerden geçmiş, büyülü yeteneklere sahip ve mutasyona uğramış canavar avcılarından biridir. Hikaye, Geralt'ın güçlü bir büyücü olan Yennefer ve geleceğin prensesi Ciri ile yollarının kesişmesiyle şekillenir. Üçünün kaderleri, "Kıta" olarak bilinen dünyanın siyasi çalkantıları ve doğaüstü tehditlerle iç içe geçer.</p>
+                </div>
+                
+                <div class="oyuncu-kadrosu">
+                    <h3>Oyuncu Kadrosu</h3>
+                    <div class="oyuncu-grid">
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">HC</div>
+                            <h4>Henry Cavill</h4>
+                            <p>Geralt of Rivia</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">AC</div>
+                            <h4>Anya Chalotra</h4>
+                            <p>Yennefer of Vengerberg</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">FA</div>
+                            <h4>Freya Allan</h4>
+                            <p>Princess Cirilla</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">JM</div>
+                            <h4>Joey Batey</h4>
+                            <p>Jaskier</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">MT</div>
+                            <h4>MyAnna Buring</h4>
+                            <p>Tissaia de Vries</p>
+                        </div>
+                        <div class="oyuncu">
+                            <div class="oyuncu-img">KH</div>
+                            <h4>Kim Bodnia</h4>
+                            <p>Vesemir</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2023 Dizi Dünyası - Tüm hakları saklıdır.</p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
